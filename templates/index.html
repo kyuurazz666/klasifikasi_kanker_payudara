@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SVM Breast Cancer Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>🧬 Deteksi Kanker Payudara</h1>
+
+    <form action="/predict" method="POST">
+        {% for f in features %}
+        <label>{{ f }}</label>
+        <input type="number" step="any" name="{{ f }}" required>
+        {% endfor %}
+
+
+        <button type="submit">🔍 Prediksi</button>
+    </form>
+</div>
+
+</body>
+</html>

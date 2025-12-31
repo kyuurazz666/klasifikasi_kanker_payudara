@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hasil Prediksi</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>📊 Hasil Prediksi</h1>
+
+    <h2>{{ result }}</h2>
+
+    <p>Probabilitas Jinak: <b>{{ prob_benign }}</b></p>
+    <p>Probabilitas Ganas: <b>{{ prob_malignant }}</b></p>
+
+    <h3>Confusion Matrix Model</h3>
+    <img src="{{ url_for('static', filename='plots/confusion_matrix.png') }}">
+
+    <a href="/">⬅ Kembali</a>
+</div>
+</body>
+</html>
